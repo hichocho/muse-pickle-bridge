@@ -1,0 +1,11 @@
+{
+  "name": "mp-relay",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "observability": {"enabled": false},
+  "d1_databases": [
+    {"binding":"DB", "database_name":"mp-signals", "database_id":"00000000-0000-0000-0000-000000000000"}
+  ]
+}
